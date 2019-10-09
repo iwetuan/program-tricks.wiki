@@ -1,7 +1,7 @@
 
 > shell 部分
 - [Linux awk 命令](https://www.runoob.com/linux/linux-comm-awk.html)
-
+- [Linux sed 命令](https://www.jb51.net/article/111306.htm)
 
 >dcoker
 - [Docker-compose.yml](https://docs.docker.com/compose/compose-file/)
