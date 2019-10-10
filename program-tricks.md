@@ -1,3 +1,6 @@
+>msys2
+- [使用windows变量](https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/)
+- [管理packages](https://github.com/msys2/msys2/wiki/Using-packages)
 
 > shell 部分
 - [Linux awk 命令](https://www.runoob.com/linux/linux-comm-awk.html)
