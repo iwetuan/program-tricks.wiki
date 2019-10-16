@@ -1,3 +1,5 @@
+centos 校准时间
+>[更改时区](https://blog.csdn.net/hnmpf/article/details/85157347)
 >msys2
 - [使用windows变量](https://sourceforge.net/p/msys2/discussion/general/thread/dbe17030/)
 - [管理packages](https://github.com/msys2/msys2/wiki/Using-packages)
