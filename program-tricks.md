@@ -1,3 +1,6 @@
+> git nginx
+- [搭建git服务器](https://beginor.github.io/2016/03/12/http-git-server-on-nginx.html)
+
 > ssh
 -[免密 authorized_keys](https://blog.csdn.net/qq276291420/article/details/79667956)
 
